@@ -44,7 +44,7 @@
                     "open_issues": 0,
                     "owner": "aiimaginglab",
                     "repo": "PCFlow",
-                    "stars": 18,
+                    "stars": 19,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:20:32.271Z"
@@ -82,7 +82,7 @@
                     "id": 1301230809,
                     "language": "Python",
                     "license": null,
-                    "last_commit": "2026-08-29T05:54:57Z",
+                    "last_commit": "2026-12-01T11:18:47Z",
                     "open_issues": 3,
                     "owner": "zhoushen1",
                     "repo": "QuReC",
@@ -107,7 +107,7 @@
                     "open_issues": 0,
                     "owner": "filippawlicki",
                     "repo": "nanovsr",
-                    "stars": 74,
+                    "stars": 75,
                     "topics": [
                       "edgeai",
                       "video-super-resolution",
@@ -442,7 +442,7 @@
                     "open_issues": 14,
                     "owner": "cswry",
                     "repo": "VOSR",
-                    "stars": 379,
+                    "stars": 381,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:20:32.271Z"
@@ -480,7 +480,7 @@
                     "id": 1032166500,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-04-17T06:35:33Z",
+                    "last_commit": "2026-12-01T17:42:32Z",
                     "open_issues": 5,
                     "owner": "hokiyoshi",
                     "repo": "UCAN",
@@ -528,7 +528,7 @@
                     "open_issues": 3,
                     "owner": "sspBIT",
                     "repo": "CDA-VSR",
-                    "stars": 42,
+                    "stars": 43,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:20:32.271Z"
@@ -566,7 +566,7 @@
                     "id": 1163196019,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-07-20T12:40:38Z",
+                    "last_commit": "2026-12-01T12:03:32Z",
                     "open_issues": 3,
                     "owner": "JZD151",
                     "repo": "Real-IISR",
@@ -785,7 +785,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:45:58.543Z",
+    "last_updated": "2026-12-01T23:41:34.318Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect super-resolution related papers, data, repositories",
@@ -797,7 +797,7 @@
       "open_issues": 7,
       "owner": "ChaofWang",
       "repo": "Awesome-Super-Resolution",
-      "stars": 3100,
+      "stars": 3101,
       "topics": []
     },
     "original_repository_sha": "3847a5b3b91490da406ca6d71e3e6b7cd431a1ee",
